@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.3.5] - 2026-11-29
+
+### Changed
+- Refresh development Node.js declarations from @types/node 26.4.0 to 26.6.6 and transitive undici-types 8.3.0 to 8.9.0 after the seven-day publication gate. No PDF engine or runtime API changes.
+
 ## [1.3.4] - 2026-11-26
 
 ### Changed
