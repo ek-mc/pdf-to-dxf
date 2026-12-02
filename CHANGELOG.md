@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.6] - 2026-12-02
+
+### Fixed
+- Pin ESLint’s development-only cross-spawn to 7.1.0 for GHSA-ghv9-86vm-4v8m (Windows batch argument injection). Runtime PDF dependencies are unchanged. The verified vulnerability fix uses the authorized seven-day age exception.
+
+### Tests
+- Add actual ESLint dependency argument-roundtrip and Windows batch-injection regression checks.
+
 ## [1.3.5] - 2026-11-29
 
 ### Changed
