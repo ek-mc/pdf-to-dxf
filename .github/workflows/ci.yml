@@ -42,3 +42,15 @@ jobs:
 
       - name: Real PDF conversion smoke test
         run: pnpm test:cli
+
+  windows-spawn-security:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7.0.0
+      - uses: pnpm/action-setup@v5
+      - uses: actions/setup-node@v7.0.0
+        with:
+          node-version: '24'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - run: pnpm test:spawn-security
