@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3.7] - 2026-12-09
+
+### Fixed
+- Update development-only ESLint cross-spawn 7.1.0 to 7.1.2 and minimatch 11.0.9 to 11.0.10 for GHSA-w3gc-668g-rf8f and GHSA-3924-r96c-gp9w after the seven-day publication gate. Runtime PDF dependencies unchanged.
+
+### Tests
+- Cover quoted Windows batch commands and actual API Extractor matcher cache isolation without weakening existing checks.
+
+### Upgrade Notes
+None.
+
 ## [1.3.6] - 2026-12-02
 
 ### Fixed

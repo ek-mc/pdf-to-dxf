@@ -30,6 +30,9 @@ jobs:
         run: pnpm lint
       - name: Test
         run: pnpm test
+
+      - name: Matcher cache security regression
+        run: pnpm test:matcher-security
       - name: Build
         run: pnpm build
 
