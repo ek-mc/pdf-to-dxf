@@ -33,6 +33,9 @@ jobs:
 
       - name: Matcher cache security regression
         run: pnpm test:matcher-security
+      - name: Semver range security regression
+        run: pnpm test:semver-security
+
       - name: Build
         run: pnpm build
 

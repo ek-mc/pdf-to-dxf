@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3.8] - 2026-12-16
+
+### Fixed
+- Update development-only semver 6.3.1 to 6.3.2 and 7.5.4/7.8.5 to 7.8.6 for GHSA-rfgr-cjwv-66j6 after the seven-day publication gate. Runtime PDF dependencies are unchanged.
+
+### Tests
+- Exercise actual locked semver copies with ordinary ranges and bounded hostile-prefix parsing in isolated processes.
+
+### Upgrade Notes
+None.
+
 ## [1.3.7] - 2026-12-09
 
 ### Fixed
