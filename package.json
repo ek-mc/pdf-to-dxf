@@ -1,6 +1,6 @@
 {
   "name": "pdf-to-dxf",
-  "version": "1.3.8",
+  "version": "1.3.9",
   "description": "Convert PDF files to AutoCAD DXF format \u2014 React component + CLI. Part of the ek-mc civil toolset.",
   "keywords": [
     "pdf",
@@ -65,7 +65,8 @@
     "test:cli": "node scripts/cli-smoke.mjs",
     "test:spawn-security": "node scripts/spawn-security.cjs",
     "test:matcher-security": "node scripts/matcher-security.cjs",
-    "test:semver-security": "node scripts/semver-security.cjs"
+    "test:semver-security": "node scripts/semver-security.cjs",
+    "test:vite-security": "node scripts/vite-security.mjs"
   },
   "peerDependencies": {
     "react": ">=17.0.0",
@@ -98,7 +99,7 @@
     "react-dom": "^19.3.1",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.72.1",
-    "vite": "^8.3.5",
+    "vite": "8.3.7",
     "vite-plugin-dts": "^5.1.2",
     "vitest": "^4.1.12"
   },
@@ -112,7 +113,8 @@
       "minimatch@>=7 <11.0.1": "11.0.10",
       "eslint>cross-spawn": "7.1.2",
       "semver@>=6 <6.3.2": "6.3.2",
-      "semver@>=7 <7.8.6": "7.8.6"
+      "semver@>=7 <7.8.6": "7.8.6",
+      "rolldown": "1.2.18"
     }
   }
 }
