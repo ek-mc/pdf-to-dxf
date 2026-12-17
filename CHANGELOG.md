@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.3.9] - 2026-12-17
+
+### Fixed
+- Update development-only Vite 8.3.5 to 8.3.7 for GHSA-p4f5-76q4-ffq7. Pin compatible rolldown 1.2.18 and its bindings to avoid newly resolved optional prerelease dependencies. Runtime PDF dependencies unchanged.
+
+### Tests
+- Add actual Vite virtual-module injection parsing/canary regression to both CI workflows; it fails on baseline Vite 8.3.5.
+- All new exact lockfile versions meet the seven-day registry-publication gate; no age exception.
+
+### Upgrade Notes
+None. The advisory concerns network-exposed development servers; repository dev configuration does not expose a server by default.
+
 ## [1.3.8] - 2026-12-16
 
 ### Fixed

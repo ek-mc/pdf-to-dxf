@@ -35,6 +35,8 @@ jobs:
         run: pnpm test:matcher-security
       - name: Semver range security regression
         run: pnpm test:semver-security
+      - name: Vite virtual-module security regression
+        run: pnpm test:vite-security
 
       - name: Build
         run: pnpm build
