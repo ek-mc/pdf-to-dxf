@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.3.10] - 2026-12-23
+
+### Fixed
+- Align Vite 8.4.3 with its required Rolldown 1.4.0 instead of the stale 1.2.18 override that breaks PR #67 builds. Preserve unrelated dependency targets.
+
+### Tests
+- Add an actual in-memory library-build regression for builtin plugin compatibility alongside the existing Vite security checks.
+
+### Upgrade Notes
+- No runtime PDF dependency or deployment configuration changes.
+
+
 ## [1.3.9] - 2026-12-17
 
 ### Fixed
