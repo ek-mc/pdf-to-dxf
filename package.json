@@ -1,6 +1,6 @@
 {
   "name": "pdf-to-dxf",
-  "version": "1.3.9",
+  "version": "1.3.10",
   "description": "Convert PDF files to AutoCAD DXF format \u2014 React component + CLI. Part of the ek-mc civil toolset.",
   "keywords": [
     "pdf",
@@ -99,7 +99,7 @@
     "react-dom": "^19.3.1",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.72.1",
-    "vite": "8.3.7",
+    "vite": "8.4.3",
     "vite-plugin-dts": "^5.1.2",
     "vitest": "^4.1.12"
   },
@@ -114,7 +114,7 @@
       "eslint>cross-spawn": "7.1.2",
       "semver@>=6 <6.3.2": "6.3.2",
       "semver@>=7 <7.8.6": "7.8.6",
-      "rolldown": "1.2.18"
+      "rolldown": "1.4.0"
     }
   }
 }
