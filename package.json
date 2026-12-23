@@ -101,7 +101,7 @@
     "typescript-eslint": "^8.72.1",
     "vite": "8.4.3",
     "vite-plugin-dts": "^5.1.2",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@10.4.1",
   "engines": {
