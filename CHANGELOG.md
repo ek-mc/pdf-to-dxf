@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3.11] - 2027-01-01
+
+### Fixed
+- Update development-only minimatch 11.0.10 to 11.0.23 (plus compatible brace-expansion and nonrecursive-glob-match) to fix inherited/non-finite option cache poisoning and published matcher cache-memory advisories. Update ESLint’s js-yaml 4.3.2 to 4.3.3 to bound alias-expanded sequence keys. Runtime application dependencies are unchanged; all new exact versions satisfy the seven-day publication gate.
+
+### Tests
+- Add actual locked-tool cache isolation regressions and bounded YAML alias-key coverage; preserve existing suites.
+
+### Known limitations
+- Development-only minimatch GHSA-p9q2-3w37-w9wr remains: 11.0.25 is deferred until 2027-01-01T21:29:13.651Z. No age exception or production-exploitability claim.
+
 ## [1.3.10] - 2026-12-23
 
 ### Fixed
