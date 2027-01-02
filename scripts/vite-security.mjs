@@ -1,3 +1,4 @@
+import { createServer as createHttpServer } from 'node:http';
 import assert from 'node:assert/strict';
 import { createServer, build } from 'vite';
 import { mkdtemp, writeFile, rm } from 'node:fs/promises';
@@ -6,7 +7,11 @@ import { join } from 'node:path';
 
 // Load actual Vite virtual modules with attacker-controlled quotes/newlines.
 // Generated JavaScript must parse and must never execute the suffix as code.
-const server = await createServer({ server: { middlewareMode: true }, optimizeDeps: { noDiscovery: true } });
+// Use a private, non-listening HTTP server instead of binding shared port 24678.
+const server = await createServer({
+  server: { middlewareMode: true, watch: null, ws: { server: createHttpServer() } },
+  optimizeDeps: { noDiscovery: true },
+});
 try {
   for (const prefix of ['__vite-browser-external:', '__vite-optional-peer-dep:']) {
     const suffix = 'probe"); globalThis.__viteSecurityCanary = true; //\n` ${process} :peer:parent';

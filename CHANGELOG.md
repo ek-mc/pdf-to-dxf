@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.12] - 2027-01-02
+
+### Fixed
+- Update development tooling to minimatch 11.0.27 from 11.0.23 for the mergeRows CPU advisory (GHSA-p9q2-3w37-w9wr), with @isaacs/nonrecursive-glob-match 1.1.11 → 1.1.13. No runtime dependency changes.
+
+### Tests
+- Isolate the Vite virtual-module regression from filesystem watchers and shared WebSocket port 24678 to prevent local hangs.
+- Check that merging brace alternatives does not accept mismatched directory and extension combinations.
+
 ## [1.3.11] - 2027-01-01
 
 ### Fixed
