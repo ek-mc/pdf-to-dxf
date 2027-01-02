@@ -29,3 +29,12 @@ depthLimited(deepPath, deepPattern, {maxGlobstarRecursion:Infinity});
 assert.equal(depthLimited(deepPath, deepPattern), false);
 assert.equal(minimatch('cache-a', 'cache-{a,b}', {braceExpandMax:2}), true);
 console.log('Inherited and non-finite option cache isolation passed');
+
+// Check merged brace rows keep directory and suffix alternatives correlated.
+const rows = new Minimatch('{src/a.ts,src/b.ts,test/a.js,test/b.js}');
+for (const name of ['a', 'b']) {
+  assert.equal(rows.match(`src/${name}.ts`), true);
+  assert.equal(rows.match(`test/${name}.js`), true);
+  assert.equal(rows.match(`src/${name}.js`), false);
+  assert.equal(rows.match(`test/${name}.ts`), false);
+}
